@@ -1,3 +1,5 @@
+这个分支是一个空的环境，没有引用任何外部库
+
 ## ***How to import 3rdparty***
 * IF USE VCPKG IN WIN32
   * using `vcpkg` to install it
